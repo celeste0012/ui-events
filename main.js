@@ -25,6 +25,8 @@ designLink.addEventListener('animationend', jumpHandler)
 // Ga zelf verder met de overige elementen, aan de hand van de instructies
 // Maak bijvoorbeeld een scale animatie als je op de Frontend link klikt
 
+
+// scaleyyyyyyyyyyyy
 // Stap 1: querySelector
 // let scaleLink = document.querySelector...
 
@@ -40,4 +42,22 @@ scaleLink.addEventListener('click' , scale)
 
 function scale() {
   scaleLink.classList.toggle("scale")
+}
+
+
+
+// &&&&&&&&&&&&&&&&&&&
+
+const translateLink = document.querySelector('a[href="#and"]')
+
+translateLink.addEventListener('click' , translate)
+
+function translate() {
+  translateLink.id = "bye"
+}
+
+translateLink.addEventListener('transitionend' , unbye)
+
+function unbye() {
+  translateLink.removeAttribute("id")
 }

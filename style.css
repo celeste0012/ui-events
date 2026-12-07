@@ -16,6 +16,7 @@ body {
   font-family: 'Open Sans', sans-serif;
   font-size: 1rem;
   background: var(--secondary);
+  overflow: hidden;
 }
 h1, h2, p, a {
   color: var(--primary)
@@ -94,4 +95,17 @@ a[href="#frontend"] {
 
 .scale {
 scale: 2;
+}
+
+a[href="#and"] {
+  transition-duration: 10s;
+  transition-timing-function: ease-in;
+  position: relative;
+  z-index: 10;
+}
+
+#bye {
+  translate: 200vw;
+  transition-duration: 1s;
+  transition-timing-function: ease-out;
 }
