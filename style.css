@@ -84,3 +84,14 @@ a[href="#design"] {
 
 
 /* Hieronder komen jouw animaties en stijlen */
+
+a[href="#frontend"] {
+  transition-duration: 2s;
+  transition-timing-function: cubic-bezier(0.690, -0.360, 0.395, 1.340);
+  position: relative;
+  z-index: 10;
+}
+
+.scale {
+scale: 2;
+}
