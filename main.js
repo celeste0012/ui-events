@@ -88,3 +88,22 @@ function colorChangeOn() {
 function colorChangeOff() {
   hueLink.classList.remove("color_change")
 }
+
+
+// textttttttttttttt
+
+const textLink = document.querySelector('a[href="#fix"]')
+const html = document.querySelector("html")
+
+textLink.addEventListener('mouseover' , textChange)
+textLink.addEventListener('click' , noMore)
+
+function textChange() {
+  textLink.textContent = "Assault"
+  html.classList.add("whee")
+}
+
+function noMore() {
+  textLink.textContent = "Fix"
+  html.classList.remove("whee")
+}

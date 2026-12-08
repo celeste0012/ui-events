@@ -153,3 +153,31 @@ a[href="#sprint-5"].color_change {
   animation-duration: 4s;
   animation-iteration-count: infinite;
 }
+
+/* fix */
+
+@keyframes --whee {
+  0% {
+    filter: contrast(1) hue-rotate(0turn) brightness(1) invert(0%);
+    backdrop-filter: contrast(1) hue-rotate(0turn) brightness(1) invert(0%);
+    rotate: 0turn;
+    translate: 5em;
+    transform-origin: top;
+    text-shadow: #9d7beb 0 0;
+  }
+  100% {
+    filter: contrast(4) hue-rotate(10turn) brightness(10) invert(100%);
+    backdrop-filter: contrast(4) hue-rotate(10turn) brightness(10) invert(100%);
+    rotate: 5turn;
+    translate: -5em;
+    transform-origin: bottom;
+    text-shadow: #9d7beb 2em 2em;
+  }
+}
+
+.whee {
+animation-name: --whee;
+animation-iteration-count: infinite;
+animation-duration: 1s;
+animation-direction: alternate;
+}
