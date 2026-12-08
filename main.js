@@ -61,3 +61,14 @@ translateLink.addEventListener('transitionend' , unbye)
 function unbye() {
   translateLink.removeAttribute("id")
 }
+
+
+// shakeyyyyyyyyyy
+
+const shakeLink = document.querySelector('a[href="#development"]')
+
+shakeLink.addEventListener('dblclick' , shake)
+
+function shake() {
+  shakeLink.classList.toggle("shake")
+}

@@ -109,3 +109,29 @@ a[href="#and"] {
   transition-duration: 2s;
   transition-timing-function: ease-out;
 }
+
+@keyframes --shake {
+  0%, 50%, 100% {
+    rotate: 0deg;
+  }
+
+  25% {
+    rotate: 75deg;
+  }
+
+  75% {
+    rotate: -75deg;
+  }
+}
+
+a[href="#development"] {
+  animation-name: --shake;
+  animation-duration: .5s;
+  animation-timing-function: ease-in;
+  animation-iteration-count: infinite;
+  animation-play-state: paused;
+}
+
+a[href="#development"].shake {
+  animation-play-state: running;
+}
