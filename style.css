@@ -135,3 +135,21 @@ a[href="#development"] {
 a[href="#development"].shake {
   animation-play-state: running;
 }
+
+@keyframes --color_change {
+  0% {
+    filter: brightness(30) hue-rotate(0turn);
+    color: black;
+  }
+
+  100% {
+    filter: brightness(30) hue-rotate(1turn);
+    color: black;
+  }
+}
+
+a[href="#sprint-5"].color_change {
+  animation-name: --color_change;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}

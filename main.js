@@ -72,3 +72,19 @@ shakeLink.addEventListener('dblclick' , shake)
 function shake() {
   shakeLink.classList.toggle("shake")
 }
+
+
+// hueeeeeeeeeee
+
+const hueLink = document.querySelector('a[href="#sprint-5"]')
+
+hueLink.addEventListener('focusin' , colorChangeOn)
+hueLink.addEventListener('focusout' , colorChangeOff)
+
+function colorChangeOn() {
+  hueLink.classList.add("color_change")
+}
+
+function colorChangeOff() {
+  hueLink.classList.remove("color_change")
+}
