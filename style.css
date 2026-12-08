@@ -98,7 +98,7 @@ scale: 2;
 }
 
 a[href="#and"] {
-  transition-duration: 10s;
+  transition-duration: 40s;
   transition-timing-function: ease-in;
   position: relative;
   z-index: 10;
@@ -106,6 +106,6 @@ a[href="#and"] {
 
 #bye {
   translate: 200vw;
-  transition-duration: 1s;
+  transition-duration: 2s;
   transition-timing-function: ease-out;
 }
